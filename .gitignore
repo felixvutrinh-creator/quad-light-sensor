@@ -1,0 +1,35 @@
+# --- KiCad: Backups & temporäre Dateien ---
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*~
+_autosave-*
+\#auto_saved_files#
+*.lck
+fp-info-cache
+~*.lck
+
+# Lokale, benutzerspezifische Einstellungen (Fensterlayout, zuletzt geöffnet ...)
+*.kicad_prl
+
+# --- Fertigungsdaten (werden pro Release erzeugt, nicht eingecheckt) ---
+hardware/production/
+hardware/gerbers/
+*.zip
+
+# Datenblätter nur verlinken, nicht einchecken (Urheberrecht/Größe)
+datasheets/*.pdf
+
+# --- Firmware / Tools ---
+.pio/
+build/
+__pycache__/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
