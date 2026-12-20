@@ -68,4 +68,13 @@ Fortschritt und Gelerntes: [docs/learning-log.md](docs/learning-log.md)
 
 ## Lizenz
 
-Hardware: noch offen (Vorschlag: CERN-OHL-P-2.0 oder CERN-OHL-S-2.0)
+Copyright 2026 FeunLx
+
+Dieses Projekt (Hardware-Design und Dokumentation) steht unter der
+**CERN Open Hardware Licence Version 2 – Permissive** (CERN-OHL-P-2.0),
+siehe [LICENSE](LICENSE).
+
+SPDX-License-Identifier: CERN-OHL-P-2.0
+
+Das Design wird „wie besehen“ bereitgestellt, ohne jegliche Gewährleistung
+(siehe Abschnitt 5 der Lizenz).
